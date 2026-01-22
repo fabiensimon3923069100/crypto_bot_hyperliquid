@@ -1,0 +1,97 @@
+{
+  "timestamp": 1769091286266,
+  "disclaimer": "This shortlist is a candidate list only and not financial advice.",
+  "items": [
+    {
+      "coin": "SOL",
+      "direction": "long",
+      "entry": 129.315,
+      "sl": 128.46214285714285,
+      "tp1": 130.33842857142858,
+      "tp2": 131.19128571428573,
+      "leverage": 20,
+      "final_score": 56.73106464249727,
+      "liquidity_score": 100.0,
+      "setup_score": 12.0,
+      "risk_score": 18.344676787513606,
+      "reasons": [
+        "positive_flow",
+        "liquidity_ok"
+      ],
+      "timestamp": 1769091286266
+    },
+    {
+      "coin": "XRP",
+      "direction": "long",
+      "entry": 1.93125,
+      "sl": 1.9174157142857142,
+      "tp1": 1.9478511428571428,
+      "tp2": 1.9616854285714285,
+      "leverage": 20,
+      "final_score": 56.58202617768702,
+      "liquidity_score": 100.0,
+      "setup_score": 12.0,
+      "risk_score": 19.089869111564887,
+      "reasons": [
+        "positive_flow",
+        "liquidity_ok"
+      ],
+      "timestamp": 1769091286266
+    },
+    {
+      "coin": "kPEPE",
+      "direction": "short",
+      "entry": 0.004971,
+      "sl": 0.0050352,
+      "tp1": 0.004893959999999999,
+      "tp2": 0.00482976,
+      "leverage": 20,
+      "final_score": 56.25792313784836,
+      "liquidity_score": 92.77380233928022,
+      "setup_score": 24.0,
+      "risk_score": 35.064538404498606,
+      "reasons": [
+        "ret_4h_negative",
+        "negative_flow",
+        "liquidity_ok"
+      ],
+      "timestamp": 1769091286266
+    },
+    {
+      "coin": "ETH",
+      "direction": "long",
+      "entry": 2978.05,
+      "sl": 2951.341428571429,
+      "tp1": 3010.1002857142857,
+      "tp2": 3036.8088571428575,
+      "leverage": 20,
+      "final_score": 56.09813295505074,
+      "liquidity_score": 100.0,
+      "setup_score": 12.0,
+      "risk_score": 21.509335224746323,
+      "reasons": [
+        "positive_flow",
+        "liquidity_ok"
+      ],
+      "timestamp": 1769091286266
+    },
+    {
+      "coin": "BTC",
+      "direction": "long",
+      "entry": 89637.5,
+      "sl": 89227.87142857142,
+      "tp1": 90129.05428571429,
+      "tp2": 90538.68285714286,
+      "leverage": 20,
+      "final_score": 49.44248587442357,
+      "liquidity_score": 75.94958888888888,
+      "setup_score": 12.0,
+      "risk_score": 12.69935118343771,
+      "reasons": [
+        "positive_flow",
+        "liquidity_ok"
+      ],
+      "timestamp": 1769091286266
+    }
+  ]
+}

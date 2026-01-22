@@ -1,0 +1,938 @@
+{
+  "BTC": {
+    "pass_filters": true,
+    "excluded_reason": [],
+    "scores": {
+      "liquidity_score": 75.94958888888888,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 12.69935118343771,
+      "final_score_long": 49.44248587442357,
+      "final_score_short": 49.44248587442357,
+      "pass_filters": true,
+      "leverage": 20
+    },
+    "metrics": {
+      "spread_bps": 0.11156045181982986,
+      "depth_0_25bps_total": 113.41852000000002,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 22387092.62997,
+      "realized_vol_24h": 0.00806156805976163
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": "long"
+  },
+  "ETH": {
+    "pass_filters": true,
+    "excluded_reason": [],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 21.509335224746323,
+      "final_score_long": 56.09813295505074,
+      "final_score_short": 56.09813295505074,
+      "pass_filters": true,
+      "leverage": 20
+    },
+    "metrics": {
+      "spread_bps": 0.3357901982838067,
+      "depth_0_25bps_total": 6309.494799999999,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 7714388.688800001,
+      "realized_vol_24h": 0.012763246431745869
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": "long"
+  },
+  "ATOM": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 64.87921655286137,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 41.84632693176037,
+      "final_score_long": 39.738460407149404,
+      "final_score_short": 39.738460407149404,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 5.9169096825994085,
+      "depth_0_25bps_total": 16277.940000000002,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 566.633914,
+      "realized_vol_24h": 0.012210209951788474
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "MATIC": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "missing_spread",
+      "depth_too_low",
+      "missing_volume"
+    ],
+    "scores": {
+      "liquidity_score": null,
+      "setup_score_long": 12.0,
+      "setup_score_short": 0.0,
+      "risk_score": 21.576984549812934,
+      "final_score_long": null,
+      "final_score_short": null,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": null,
+      "depth_0_25bps_total": 0.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": null,
+      "realized_vol_24h": null
+    },
+    "reasons_long": [
+      "positive_flow"
+    ],
+    "reasons_short": [],
+    "selected_direction": null
+  },
+  "DYDX": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "spread_too_wide",
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 50.0,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 44.875462379606745,
+      "final_score_long": 28.52490752407865,
+      "final_score_short": 39.324907524078654,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 16.98850444532503,
+      "depth_0_25bps_total": 41663.4,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 3970.082948,
+      "realized_vol_24h": 0.013571500453267157
+    },
+    "reasons_long": [],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow"
+    ],
+    "selected_direction": null
+  },
+  "SOL": {
+    "pass_filters": true,
+    "excluded_reason": [],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 18.344676787513606,
+      "final_score_long": 56.73106464249727,
+      "final_score_short": 56.73106464249727,
+      "pass_filters": true,
+      "leverage": 20
+    },
+    "metrics": {
+      "spread_bps": 0.7733054943370319,
+      "depth_0_25bps_total": 70798.17,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 4236689.1375,
+      "realized_vol_24h": 0.010642577743045166
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": "long"
+  },
+  "AVAX": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 89.74035466299988,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 26.915927905695746,
+      "final_score_long": 51.4259385509108,
+      "final_score_short": 51.4259385509108,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 2.4363503471800168,
+      "depth_0_25bps_total": 58172.93,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 37998.60092,
+      "realized_vol_24h": 0.012533850357569841
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "BNB": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 15.648066977837894,
+      "final_score_long": 51.870386604432426,
+      "final_score_short": 62.67038660443242,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 0.9009972913760734,
+      "depth_0_25bps_total": 223.37300000000005,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 15468.48786,
+      "realized_vol_24h": 0.00770716984262019
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "APE": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "spread_too_wide",
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 50.0,
+      "setup_score_long": 24.0,
+      "setup_score_short": 0.0,
+      "risk_score": 51.8026487378569,
+      "final_score_long": 37.93947025242862,
+      "final_score_short": 27.139470252428623,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 10.424811050300013,
+      "depth_0_25bps_total": 292933.19999999995,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 364.2907,
+      "realized_vol_24h": 0.013175022716303593
+    },
+    "reasons_long": [
+      "ret_4h_positive",
+      "positive_flow"
+    ],
+    "reasons_short": [],
+    "selected_direction": null
+  },
+  "OP": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 74.9357007126917,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 39.32847423506187,
+      "final_score_long": 38.36180040242972,
+      "final_score_short": 49.161800402429726,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 4.509001900223163,
+      "depth_0_25bps_total": 342698.4,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 23499.792155,
+      "realized_vol_24h": 0.014911170722216309
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "LTC": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 19.433165915053007,
+      "final_score_long": 56.5133668169894,
+      "final_score_short": 56.5133668169894,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 0.5823984624667017,
+      "depth_0_25bps_total": 2916.8599999999997,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 38553.20749,
+      "realized_vol_24h": 0.010390883237752209
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "ARB": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 71.29513825269984,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 40.93677073951804,
+      "final_score_long": 42.165944240541336,
+      "final_score_short": 42.165944240541336,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 5.018680644622023,
+      "depth_0_25bps_total": 827817.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 31377.829764000002,
+      "realized_vol_24h": 0.01476455817798126
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "DOGE": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 20.401050388065787,
+      "final_score_long": 56.319789922386846,
+      "final_score_short": 56.319789922386846,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 0.7967810047416438,
+      "depth_0_25bps_total": 14243939.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 64996.13879999999,
+      "realized_vol_24h": 0.012720367357437073
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "INJ": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 83.92563057987257,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 31.217016239893155,
+      "final_score_long": 43.13056745497677,
+      "final_score_short": 53.93056745497677,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 3.25041171881784,
+      "depth_0_25bps_total": 16049.399999999998,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 1233.85804,
+      "realized_vol_24h": 0.014037034214172833
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "SUI": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 97.68806758283682,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 25.962909616833173,
+      "final_score_long": 48.998241730626255,
+      "final_score_short": 59.79824173062626,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 1.3236705384028458,
+      "depth_0_25bps_total": 248883.2,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 39258.62123999999,
+      "realized_vol_24h": 0.01408864825542084
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "kPEPE": {
+    "pass_filters": true,
+    "excluded_reason": [],
+    "scores": {
+      "liquidity_score": 92.77380233928022,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 35.064538404498606,
+      "final_score_long": 45.457923137848354,
+      "final_score_short": 56.25792313784836,
+      "pass_filters": true,
+      "leverage": 20
+    },
+    "metrics": {
+      "spread_bps": 2.01166767250077,
+      "depth_0_25bps_total": 200914312.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 929625.25495,
+      "realized_vol_24h": 0.018541364463708614
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": "short"
+  },
+  "CRV": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 87.4482030597527,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 32.11358894223261,
+      "final_score_long": 44.18415328246692,
+      "final_score_short": 54.98415328246692,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 2.7572515716346224,
+      "depth_0_25bps_total": 454374.79999999993,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 56456.20729599999,
+      "realized_vol_24h": 0.012217364940438251
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "LDO": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 25.40900696413927,
+      "final_score_long": 55.31819860717215,
+      "final_score_short": 55.31819860717215,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 0.7586533902330963,
+      "depth_0_25bps_total": 232250.8,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 24768.01628,
+      "realized_vol_24h": 0.0139124794593088
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "LINK": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 20.656672731688616,
+      "final_score_long": 50.868665453662274,
+      "final_score_short": 61.66866545366227,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 0.8077870673300392,
+      "depth_0_25bps_total": 36197.8,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 30061.6176,
+      "realized_vol_24h": 0.011713360165593129
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "STX": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "spread_too_wide",
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 50.0,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 50.515591028570704,
+      "final_score_long": 27.39688179428586,
+      "final_score_short": 38.19688179428586,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 8.174558259447352,
+      "depth_0_25bps_total": 184633.00000000003,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 1301.4789,
+      "realized_vol_24h": 0.014136590090737004
+    },
+    "reasons_long": [],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow"
+    ],
+    "selected_direction": null
+  },
+  "RNDR": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "missing_spread",
+      "depth_too_low",
+      "missing_volume"
+    ],
+    "scores": {
+      "liquidity_score": null,
+      "setup_score_long": 12.0,
+      "setup_score_short": 0.0,
+      "risk_score": 50.0,
+      "final_score_long": null,
+      "final_score_short": null,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": null,
+      "depth_0_25bps_total": 0.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": null,
+      "realized_vol_24h": null
+    },
+    "reasons_long": [
+      "positive_flow"
+    ],
+    "reasons_short": [],
+    "selected_direction": null
+  },
+  "CFX": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 80.8689782290615,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 32.099797026933814,
+      "final_score_long": 41.884182974784764,
+      "final_score_short": 52.68418297478476,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 3.6783430479313917,
+      "depth_0_25bps_total": 474261.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 348.04814,
+      "realized_vol_24h": 0.012042258490414575
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "FTM": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "missing_spread",
+      "depth_too_low",
+      "missing_volume"
+    ],
+    "scores": {
+      "liquidity_score": null,
+      "setup_score_long": 12.0,
+      "setup_score_short": 0.0,
+      "risk_score": 50.0,
+      "final_score_long": null,
+      "final_score_short": null,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": null,
+      "depth_0_25bps_total": 0.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": null,
+      "realized_vol_24h": null
+    },
+    "reasons_long": [
+      "positive_flow"
+    ],
+    "reasons_short": [],
+    "selected_direction": null
+  },
+  "GMX": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 89.46203140901096,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 23.66245927261631,
+      "final_score_long": 46.57921913863058,
+      "final_score_short": 57.379219138630575,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 2.475315602738466,
+      "depth_0_25bps_total": 6008.93,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 1199.518488,
+      "realized_vol_24h": 0.010647446139833299
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "SNX": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "spread_too_wide",
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 50.0,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 49.06577060398499,
+      "final_score_long": 27.686845879203005,
+      "final_score_short": 38.486845879203,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 23.266856600190795,
+      "depth_0_25bps_total": 121081.70000000001,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 1890.0175259999999,
+      "realized_vol_24h": 0.012307904127856479
+    },
+    "reasons_long": [],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow"
+    ],
+    "selected_direction": null
+  },
+  "XRP": {
+    "pass_filters": true,
+    "excluded_reason": [],
+    "scores": {
+      "liquidity_score": 100.0,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 19.089869111564887,
+      "final_score_long": 56.58202617768702,
+      "final_score_short": 56.58202617768702,
+      "pass_filters": true,
+      "leverage": 20
+    },
+    "metrics": {
+      "spread_bps": 0.5177993527507521,
+      "depth_0_25bps_total": 1188839.0,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 287878.95420000004,
+      "realized_vol_24h": 0.012215043952622157
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": "long"
+  },
+  "BCH": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 80.09570020481038,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 22.998161457931126,
+      "final_score_long": 43.43386278009741,
+      "final_score_short": 54.233862780097404,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 1.6801075268821022,
+      "depth_0_25bps_total": 145.83300000000003,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 33715.78533,
+      "realized_vol_24h": 0.00836239348447436
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "APT": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 65.9208537534868,
+      "setup_score_long": 12.0,
+      "setup_score_short": 12.0,
+      "risk_score": 42.31291373126529,
+      "final_score_long": 40.00971606746732,
+      "final_score_short": 40.00971606746732,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 5.771080474511849,
+      "depth_0_25bps_total": 96822.13,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 3361.164708,
+      "realized_vol_24h": 0.012678073243830516
+    },
+    "reasons_long": [
+      "positive_flow",
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "AAVE": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 98.13120958838839,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 25.537346914195595,
+      "final_score_long": 49.23845397309681,
+      "final_score_short": 60.038453973096814,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 1.2616306576256258,
+      "depth_0_25bps_total": 2165.49,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 51663.8374,
+      "realized_vol_24h": 0.013050264187515094
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  },
+  "COMP": {
+    "pass_filters": false,
+    "excluded_reason": [
+      "volume_too_low"
+    ],
+    "scores": {
+      "liquidity_score": 74.31448387828662,
+      "setup_score_long": 0.0,
+      "setup_score_short": 24.0,
+      "risk_score": 31.846130410716988,
+      "final_score_long": 39.64084327525691,
+      "final_score_short": 50.44084327525692,
+      "pass_filters": false,
+      "leverage": null
+    },
+    "metrics": {
+      "spread_bps": 4.595972257039873,
+      "depth_0_25bps_total": 2521.6,
+      "impact_mid_bps": null,
+      "volume_quote_1h": 477.90162000000004,
+      "realized_vol_24h": 0.0089343111163259
+    },
+    "reasons_long": [
+      "liquidity_ok"
+    ],
+    "reasons_short": [
+      "ret_4h_negative",
+      "negative_flow",
+      "liquidity_ok"
+    ],
+    "selected_direction": null
+  }
+}
